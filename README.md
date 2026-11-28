@@ -26,6 +26,11 @@ flowchart LR
     G3 --> RM["Release manager<br/>dry run, release, verify"]
 ```
 
+## Version 2
+A second, one-page version of the site lives in [`docs/v2/`](docs/v2/), live at
+https://atlaslabshq.github.io/Professional-Portfolio/v2/. It is laid out like a report, opens with a before-and-after
+ledger of what my work changed, and links into the same live demos. The original site is unchanged.
+
 ## What's in it
 - **Home**: career timeline, skills, featured work, and a 60-second guided tour.
 - **Career**: an interactive CV (skim or story view); achievements open their demos in place.

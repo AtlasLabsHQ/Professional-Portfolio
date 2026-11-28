@@ -1,0 +1,270 @@
+<!doctype html>
+<!--
+  Hello again. This is the second version of the site: one page, laid out like a report.
+  Plain HTML, CSS and a few lines of JavaScript. The original version lives one folder up.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyall Negm, Business Intelligence &amp; Solutions Manager</title>
+<meta name="description" content="Nyall Negm, Business Intelligence and Solutions Manager in London. Data platforms, executive reporting and governed automation on Microsoft Power BI and Fabric.">
+<link rel="canonical" href="https://atlaslabshq.github.io/Professional-Portfolio/v2/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nyall Negm, Business Intelligence &amp; Solutions Manager">
+<meta property="og:description" content="I design and build the data platforms and reporting that leadership teams run on.">
+<meta property="og:image" content="https://atlaslabshq.github.io/Professional-Portfolio/assets/og-image.png">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='14' width='24' height='4' fill='%231F5F86'/%3E%3C/svg%3E">
+<script>
+try{var t=localStorage.getItem('v2-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="name" href="#top">Nyall Negm</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#career">Career</a>
+    <a href="#method">Method</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="bar-end">
+    <a class="quiet" href="../">Original site</a>
+    <button id="theme" type="button" aria-pressed="false">Dark</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <p class="where">Business Intelligence &amp; Solutions Manager, London</p>
+  <h1 id="hero-h">I build the data platforms and reports that leadership teams run on.</h1>
+  <p class="lede">Ten years in data and analytics, most of them on Power BI and Microsoft Fabric. My work turns manual, spreadsheet-driven reporting into governed, automated services. Here is what that changed.</p>
+
+  <table class="ledger" aria-label="What changed: before and after">
+    <thead>
+      <tr><th scope="col">What</th><th scope="col">Before</th><th scope="col">After</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">The group’s data platform</th>
+        <td><s>Zero</s></td>
+        <td><b>Group-wide</b><span>used by the C-suite, finance, operations and clients</span></td>
+      </tr>
+      <tr>
+        <th scope="row">A major account’s report</th>
+        <td><s>Weekly, a day’s work</s></td>
+        <td><b>Twice daily</b><span>each run in under an hour</span></td>
+      </tr>
+      <tr>
+        <th scope="row">Building a new dashboard</th>
+        <td><s>Weeks</s></td>
+        <td><b>Days</b><span>with standard templates</span></td>
+      </tr>
+      <tr>
+        <th scope="row">Regional teams’ time</th>
+        <td><s>Collating figures</s></td>
+        <td><b>Analysing them</b><span>automated reporting brings the data in</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="hero-links">
+    <a class="btn" href="../demo.html">Try the live BI demo</a>
+    <a href="mailto:nyall_negm@hotmail.co.uk?subject=CV%20request">Ask for my full CV</a>
+  </p>
+</section>
+
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="margin"><h2 id="work-h">Work</h2><p>Details anonymised. Every demo runs on invented data.</p></div>
+  <div class="body">
+    <p class="intro">I built a global group’s data platform from scratch. Everything else sits on it or around it, so that is how the work is grouped here.</p>
+
+    <ol class="lineage" aria-label="How data moves through the platform">
+      <li>Sources</li><li>Raw</li><li>Cleaned</li><li>Business-ready</li><li>Models and SQL</li><li>Reports, apps, automations</li>
+    </ol>
+
+    <h3 class="group">The platform</h3>
+    <article class="item">
+      <h4>Group data platform</h4>
+      <p>Snowflake, on-premises sources, SharePoint, Dataverse and files land in a layered Fabric lakehouse. One pipeline runs the whole chain through the day, with rules for what may carry on and what must stop, and an alert at each stage.</p>
+      <p class="changed">One governed source that every report, app and automation reads from.</p>
+      <a href="../explore.html?stage=platform">Follow the data through it</a>
+    </article>
+    <article class="item">
+      <h4>Post-merger data integration</h4>
+      <p>Two companies, two mature booking and billing systems, some records held in both. Combined reporting counts each item once. On set occasions data moves between systems through Fabric, checked with local teams and parity checks. Ongoing.</p>
+      <p class="changed">One combined view, and a checked, repeatable way to move data.</p>
+      <a href="../explore.html?node=merge">See it on the platform map</a>
+    </article>
+
+    <h3 class="group">Built on it</h3>
+    <article class="item">
+      <h4>Executive reporting</h4>
+      <p>Actual, budget, latest estimate and prior year in one governed model, with row-level security so each regional leader sees their own figures. A natural-language data agent reads the model so leaders can ask their own questions.</p>
+      <p class="changed">One version of the truth for leadership, instead of separate packs.</p>
+      <a href="../explore.html?stage=exec">Try the report</a>
+    </article>
+    <article class="item">
+      <h4>Automation suite</h4>
+      <p>A finance approval workflow, partner data collection, data sync into familiar SharePoint lists, and read-only monitors that check every flow and pipeline daily.</p>
+      <p class="changed">Processes that ran on email and spreadsheets now run themselves, with an audit trail.</p>
+      <a href="../explore.html?stage=auto">Watch an automation run</a>
+    </article>
+    <article class="item">
+      <h4>Order-tracking app</h4>
+      <p>A Fabric SQL database and web app to replace spreadsheet order tracking: shared editing with a version check, an audit log, saved views. Built; rolling out.</p>
+      <p class="changed">One shared, audited record the operations team works on together.</p>
+      <a href="../explore.html?stage=apps">Use the mock app</a>
+    </article>
+    <article class="item">
+      <h4>Data Q&amp;A desk</h4>
+      <p>A read-only service that answers ad hoc questions from the governed data in the business’s own definitions. A separate check reviews every answer before it goes out.</p>
+      <p class="changed">Fast, consistent answers without waiting for a new report.</p>
+      <a href="../explore.html?stage=qa">Ask it a question</a>
+    </article>
+
+    <h3 class="group">Around it</h3>
+    <article class="item">
+      <h4>Agentic delivery suite</h4>
+      <p>Toolkits for Power BI, Fabric and Power Platform with separate roles for requirements, build, review, test and release, under an overseer with a state document. Nothing approves its own work.</p>
+      <p class="changed">Many projects in parallel, each supervised, each with an audit trail.</p>
+      <a href="../explore.html?stage=suite">Run a change through it</a>
+    </article>
+    <article class="item">
+      <h4>Agent control room</h4>
+      <p>A small local dashboard to supervise many agent projects: every project lead by area, a “needs you” stack of decisions, and a policy for who may message whom. It uses no AI itself.</p>
+      <p class="changed">One person oversees many workstreams without becoming the message bus.</p>
+      <a href="../explore.html?stage=control">Open a mock control room</a>
+    </article>
+    <article class="item">
+      <h4>Workbook rebuilds</h4>
+      <p>Work out what a legacy Excel workbook really does, then redesign, rebuild and test it as a drop-in replacement.</p>
+      <p class="changed">Fragile spreadsheets become tested, maintainable tools.</p>
+      <a href="../explore.html?stage=workbook">Try a rebuild</a>
+    </article>
+
+    <p class="more"><a href="../explore.html">Open the full platform explorer</a> or <a href="../projects.html">read every case study in depth</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="career" aria-labelledby="career-h">
+  <div class="margin"><h2 id="career-h">Career</h2><p>MSc Cognitive and Clinical Neuroscience (Merit), BSc Psychology, Anglia Ruskin University.</p></div>
+  <div class="body">
+    <p class="intro">The psychology background is why I care how people actually read a report.</p>
+    <ol class="roles">
+      <li>
+        <p class="when">Apr 2022 – now</p>
+        <div>
+          <h3>Business Intelligence &amp; Solutions Manager</h3>
+          <p class="org">A global marketing procurement and supply-chain group</p>
+          <ul>
+            <li>Designed and built the group’s Fabric data platform and the C-suite, client, finance and operational reporting on it.</li>
+            <li>Co-founded the global BI function. I lead a small BI team and own the technical roadmap and data strategy.</li>
+            <li>Automated forecasting, operations and accounts-receivable reporting, so regional teams only add what is missing.</li>
+            <li>Brought AI coding agents into delivery, with independent review, testing and sign-off on every production change.</li>
+            <li>Promoted from Client Reporting Manager, via BI Lead and BI Manager.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Jan 2021 – Apr 2022</p>
+        <div>
+          <h3>Data Visualisation Lead</h3>
+          <p class="org">Department for Transport (civil service)</p>
+          <ul>
+            <li>Power BI for policy decisions and workforce planning with senior leadership.</li>
+            <li>Turned a complex database into a self-service portal used by 600+ staff.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Jan 2019 – Jan 2021</p>
+        <div>
+          <h3>Lead Business Analyst</h3>
+          <p class="org">Tag / Smoke &amp; Mirrors, a global creative production agency</p>
+          <ul>
+            <li>Global account reporting. A major account’s weekly report, a full day’s work, now runs twice a day in under an hour.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">2016 – 2018</p>
+        <div>
+          <h3>Business analysis and research</h3>
+          <p class="org">MVF; Clinical Professionals placements; Anglia Ruskin University</p>
+        </div>
+      </li>
+    </ol>
+
+    <dl class="skills">
+      <div><dt>Microsoft Fabric</dt><dd>Lakehouse, warehouse, Dataflow Gen2, pipelines, notebooks, Fabric SQL database, data agents</dd></div>
+      <div><dt>Business intelligence</dt><dd>Power BI (expert), DAX, Power Query (M), semantic modelling, row-level security, accessibility (WCAG)</dd></div>
+      <div><dt>Data and engineering</dt><dd>SQL, Snowflake, Azure SQL, REST APIs, Git; working knowledge of Python and TypeScript</dd></div>
+      <div><dt>Power Platform</dt><dd>Power Automate, Dataverse, SharePoint, Power Apps</dd></div>
+      <div><dt>AI-assisted delivery</dt><dd>Claude Code agent workflows, Copilot agents, review and approval gates</dd></div>
+      <div><dt>Leadership</dt><dd>Roadmap and data strategy, team leadership, C-suite and client stakeholders, governance</dd></div>
+    </dl>
+    <p class="more"><a href="../career.html">Read the interactive CV</a></p>
+  </div>
+</section>
+
+<section class="sec" id="method" aria-labelledby="method-h">
+  <div class="margin"><h2 id="method-h">Method</h2><p>How a change reaches production when agents help build it.</p></div>
+  <div class="body">
+    <p class="intro">I can do every step by hand, and the foundations were built that way. Agents let me run more work in parallel. The checks stay the same, and a person signs off anything that reaches production.</p>
+    <ol class="steps">
+      <li><b>Brief</b><span>I set the goal and answer questions.</span></li>
+      <li><b>Plan</b><span>An overseer keeps the plan and a state document.</span></li>
+      <li><b>Analyse</b><span>Requirements and data profiling, read-only.</span></li>
+      <li><b>Proposal</b><span>What, why, impact, backup and rollback, agreed before building.</span></li>
+      <li><b>Build</b><span>One writer per file.</span></li>
+      <li><b>Review</b><span>By a separate reviewer.</span></li>
+      <li><b>Test</b><span>Used the way a person would use it.</span></li>
+      <li><b>Parity check</b><span>Key figures against the baseline. If a number moves, it goes back to build.</span></li>
+      <li><b>Sign-off</b><span>I approve this specific change.</span></li>
+      <li><b>Release</b><span>Dry run first, then release and verify.</span></li>
+    </ol>
+    <p class="more"><a href="../how-i-work.html">See the method as an interactive map</a></p>
+  </div>
+</section>
+
+<section class="sec" id="own-time" aria-labelledby="own-h">
+  <div class="margin"><h2 id="own-h">In my own time</h2><p>Repos are private for now. Code is available on request.</p></div>
+  <div class="body">
+    <p class="intro">They all follow the same rules: private by default; dry run, log and undo; never delete.</p>
+    <dl class="side">
+      <div><dt>Money Ledger</dt><dd>Drop in bank CSV exports and get one de-duplicated ledger, with transfers, subscriptions and money leaks explained in plain English. Plain code does the deterministic work, and AI only makes the judgement calls. <em>Python, FastAPI, SQLite</em></dd></div>
+      <div><dt>Lean agent toolkit</dt><dd>A small Claude Code plugin that replaced a heavier first version an independent audit called over-engineered. Small and boring beats clever. <em>Claude Code</em></dd></div>
+      <div><dt>The Nook</dt><dd>Phone-first single-file web apps for my household: a trip companion, workshop calculators, a parametric 3D part designer. <em>Three.js, Leaflet, Supabase</em></dd></div>
+      <div><dt>Media library tools</dt><dd>Measures the quality of every film on a home media server. Clean-up runs dry first and never deletes. <em>PowerShell, Python</em></dd></div>
+      <div><dt>3D models</dt><dd>Parametric, versioned 3D-print designs, such as a monitor riser. <em>FreeCAD, OpenSCAD</em></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="contact-h">
+  <div class="margin"><h2 id="contact-h">Contact</h2></div>
+  <div class="body">
+    <p class="big"><a href="mailto:nyall_negm@hotmail.co.uk">nyall_negm@hotmail.co.uk</a></p>
+    <p>Email is quickest. My full CV is on request. You can also find me on <a href="https://www.linkedin.com/in/nyall-negm/">LinkedIn</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>© 2026 Nyall Negm, London</p>
+  <p><a href="../">See the original version of this site</a></p>
+</footer>
+
+<script src="v2.js"></script>
+</body>
+</html>
